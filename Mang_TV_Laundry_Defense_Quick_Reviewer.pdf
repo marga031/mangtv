@@ -1,0 +1,178 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [6 0 R 8 0 R 10 0 R] /Count 3 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Length 3751 >>
+stream
+0.08 0.16 0.29 rg 0 780 612 12 re f
+0.08 0.16 0.29 rg BT /F2 23 Tf 44 746 Td (MANG TV LAUNDRY) Tj ET
+0.02 0.48 0.49 rg BT /F1 12 Tf 44 715 Td (System Demonstration Flow Script & Quick Reviewer) Tj ET
+0.91 0.96 0.96 rg 44 682 524 25 re f
+0.02 0.48 0.49 rg BT /F2 9 Tf 54 690 Td (Defense handout  ?  Suggested demo length: 8?10 minutes) Tj ET
+0.08 0.16 0.29 rg BT /F2 12 Tf 44 657 Td (1. Opening \(45 seconds\)) Tj ET
+0.3 0.34 0.4 rg BT /F1 9 Tf 48 639 Td (?Good day, panel. We are presenting the Mang TV Laundry Management System, a web-based system for) Tj ET
+0.3 0.34 0.4 rg BT /F1 9 Tf 48 627 Td (customer laundry reservations and shop operations. It supports three user roles: customers, staff, and) Tj ET
+0.3 0.34 0.4 rg BT /F1 9 Tf 48 615 Td (owners. I will demonstrate the customer booking journey, staff handling, payment recording, and owner) Tj ET
+0.3 0.34 0.4 rg BT /F1 9 Tf 48 603 Td (tools.?) Tj ET
+0.08 0.16 0.29 rg BT /F2 12 Tf 44 584 Td (2. Customer journey \(2?3 minutes\)) Tj ET
+0.02 0.48 0.49 rg 44 564 21 21 re f
+1 1 1 rg BT /F2 9 Tf 50 570 Td (1) Tj ET
+0.3 0.34 0.4 rg BT /F1 9 Tf 76 566 Td (Sign in as a customer or register a demo account. Point out that the customer area is separate) Tj ET
+0.3 0.34 0.4 rg BT /F1 9 Tf 76 554 Td (from staff and owner pages.) Tj ET
+0.02 0.48 0.49 rg 44 535 21 21 re f
+1 1 1 rg BT /F2 9 Tf 50 541 Td (2) Tj ET
+0.3 0.34 0.4 rg BT /F1 9 Tf 76 537 Td (Open reservation booking. Select laundry type, an active laundry service, date, and available) Tj ET
+0.3 0.34 0.4 rg BT /F1 9 Tf 76 525 Td (time slot.) Tj ET
+0.02 0.48 0.49 rg 44 506 21 21 re f
+1 1 1 rg BT /F2 9 Tf 50 512 Td (3) Tj ET
+0.3 0.34 0.4 rg BT /F1 9 Tf 76 508 Td (Show availability and price quote before submitting. Explain that the booking flow checks the) Tj ET
+0.3 0.34 0.4 rg BT /F1 9 Tf 76 496 Td (selected date and slot against capacity.) Tj ET
+0.02 0.48 0.49 rg 44 477 21 21 re f
+1 1 1 rg BT /F2 9 Tf 50 483 Td (4) Tj ET
+0.3 0.34 0.4 rg BT /F1 9 Tf 76 479 Td (Submit the reservation, then show its reservation code and status in My Reservations. Briefly) Tj ET
+0.3 0.34 0.4 rg BT /F1 9 Tf 76 467 Td (show notifications and payment history/receipt if demo data is available.) Tj ET
+0.02 0.48 0.49 rg BT /F1 9 Tf 48 450 Td (Say: The customer can review reservation details and track its status. Online cancellation sends a) Tj ET
+0.02 0.48 0.49 rg BT /F1 9 Tf 48 438 Td (cancellation request for staff review.) Tj ET
+0.08 0.16 0.29 rg BT /F2 12 Tf 44 419 Td (3. Staff operations \(2 minutes\)) Tj ET
+0.02 0.48 0.49 rg 44 399 21 21 re f
+1 1 1 rg BT /F2 9 Tf 50 405 Td (5) Tj ET
+0.3 0.34 0.4 rg BT /F1 9 Tf 76 401 Td (Sign out and sign in using a staff demo account. Open the dashboard and reservations list.) Tj ET
+0.02 0.48 0.49 rg 44 382 21 21 re f
+1 1 1 rg BT /F2 9 Tf 50 388 Td (6) Tj ET
+0.3 0.34 0.4 rg BT /F1 9 Tf 76 384 Td (Open the demo reservation and change its status to confirmed. Show that staff can also manage) Tj ET
+0.3 0.34 0.4 rg BT /F1 9 Tf 76 372 Td (customer records and access payments.) Tj ET
+0.02 0.48 0.49 rg 44 353 21 21 re f
+1 1 1 rg BT /F2 9 Tf 50 359 Td (7) Tj ET
+0.3 0.34 0.4 rg BT /F1 9 Tf 76 355 Td (Open Payments, calculate or confirm the service total, then record a partial or full payment) Tj ET
+0.3 0.34 0.4 rg BT /F1 9 Tf 76 343 Td (using a demo method.) Tj ET
+0.02 0.48 0.49 rg BT /F1 9 Tf 48 326 Td (Say: Payment records are attached to the reservation. A full payment can complete the reservation, and) Tj ET
+0.02 0.48 0.49 rg BT /F1 9 Tf 48 314 Td (the system prepares a customer receipt email when mail is configured.) Tj ET
+0.83 0.87 0.9 rg 44 34 524 0.6 re f
+0.3 0.34 0.4 rg BT /F1 7 Tf 44 20 Td (MANG TV LAUNDRY  ?  DEFENSE HANDOUT) Tj ET
+0.3 0.34 0.4 rg BT /F1 7 Tf 548 20 Td (1) Tj ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 5 0 R >>
+endobj
+7 0 obj
+<< /Length 4355 >>
+stream
+0.08 0.16 0.29 rg 0 780 612 12 re f
+0.08 0.16 0.29 rg BT /F2 18 Tf 44 746 Td (DEMO FLOW & SYSTEM REVIEW) Tj ET
+0.08 0.16 0.29 rg BT /F2 12 Tf 44 713 Td (4. Owner tools \(1?2 minutes\)) Tj ET
+0.02 0.48 0.49 rg 44 693 21 21 re f
+1 1 1 rg BT /F2 9 Tf 50 699 Td (8) Tj ET
+0.3 0.34 0.4 rg BT /F1 9 Tf 76 695 Td (Sign in as owner. Show dashboard, then briefly visit Services, Slots, Expenses, and Reports.) Tj ET
+0.02 0.48 0.49 rg 44 676 21 21 re f
+1 1 1 rg BT /F2 9 Tf 50 682 Td (9) Tj ET
+0.3 0.34 0.4 rg BT /F1 9 Tf 76 678 Td (Explain that owners maintain services and prices, configure booking slots, review expenses and) Tj ET
+0.3 0.34 0.4 rg BT /F1 9 Tf 76 666 Td (reports, update shop settings, and manage staff accounts.) Tj ET
+0.02 0.48 0.49 rg BT /F1 9 Tf 48 649 Td (Say: Owner and staff functions are protected by role checks. Owner activity is also logged for) Tj ET
+0.02 0.48 0.49 rg BT /F1 9 Tf 48 637 Td (operational traceability.) Tj ET
+0.08 0.16 0.29 rg BT /F2 12 Tf 44 618 Td (5. Closing \(30 seconds\)) Tj ET
+0.3 0.34 0.4 rg BT /F1 9 Tf 48 600 Td (?To summarize, the system connects customer reservations with staff processing and owner oversight. It) Tj ET
+0.3 0.34 0.4 rg BT /F1 9 Tf 48 588 Td (centralizes booking, reservation status, payment history, and shop administration in one application.) Tj ET
+0.3 0.34 0.4 rg BT /F1 9 Tf 48 576 Td (Thank you. We are ready for your questions.?) Tj ET
+0.08 0.16 0.29 rg BT /F2 12 Tf 44 557 Td (Before the defense) Tj ET
+0.3 0.34 0.4 rg BT /F1 9 Tf 48 539 Td (? Prepare one working demo account for each role and confirm credentials privately.) Tj ET
+0.3 0.34 0.4 rg BT /F1 9 Tf 48 522 Td (? Use safe sample data. Have one available future slot and one reservation ready for staff processing.) Tj ET
+0.3 0.34 0.4 rg BT /F1 9 Tf 48 505 Td (? Confirm database connectivity and that the app opens on the presentation computer. Keep a) Tj ET
+0.3 0.34 0.4 rg BT /F1 9 Tf 48 493 Td (screenshot/video backup.) Tj ET
+0.3 0.34 0.4 rg BT /F1 9 Tf 48 476 Td (? Avoid displaying real customer information, passwords, .env values, or private email credentials.) Tj ET
+0.3 0.34 0.4 rg BT /F1 9 Tf 48 459 Td (? If email is not configured, describe receipt email as conditional; demonstrate the on-screen payment) Tj ET
+0.3 0.34 0.4 rg BT /F1 9 Tf 48 447 Td (result instead.) Tj ET
+0.08 0.16 0.29 rg BT /F2 12 Tf 44 428 Td (Quick system reviewer) Tj ET
+0.08 0.16 0.29 rg BT /F2 9 Tf 44 410 Td (What is the system?) Tj ET
+0.3 0.34 0.4 rg BT /F1 8.5 Tf 44 398 Td (A Laravel web application for customer laundry reservations and laundry shop operations.) Tj ET
+0.08 0.16 0.29 rg BT /F2 9 Tf 44 382 Td (Who uses it?) Tj ET
+0.3 0.34 0.4 rg BT /F1 8.5 Tf 44 370 Td (Customers book and track reservations; staff process reservations and payments; owners oversee) Tj ET
+0.3 0.34 0.4 rg BT /F1 8.5 Tf 44 359 Td (operations and settings.) Tj ET
+0.08 0.16 0.29 rg BT /F2 9 Tf 44 343 Td (What is the main workflow?) Tj ET
+0.3 0.34 0.4 rg BT /F1 8.5 Tf 44 331 Td (Customer selects laundry type, service, date, and available slot; staff confirms and processes the) Tj ET
+0.3 0.34 0.4 rg BT /F1 8.5 Tf 44 320 Td (booking; payment is recorded against the reservation.) Tj ET
+0.08 0.16 0.29 rg BT /F2 9 Tf 44 304 Td (How is price calculated?) Tj ET
+0.3 0.34 0.4 rg BT /F1 8.5 Tf 44 292 Td (The configured service price covers the base 7 kg. Each additional kilogram adds ?50. An active rush) Tj ET
+0.3 0.34 0.4 rg BT /F1 8.5 Tf 44 281 Td (service adds its configured charge. The app validates positive weight and configured prices.) Tj ET
+0.08 0.16 0.29 rg BT /F2 9 Tf 44 265 Td (How does booking capacity work?) Tj ET
+0.3 0.34 0.4 rg BT /F1 8.5 Tf 44 253 Td (Availability reflects configured slot capacity and a daily limit of 20 active reservations. Pending,) Tj ET
+0.3 0.34 0.4 rg BT /F1 8.5 Tf 44 242 Td (confirmed, and pending-cancellation reservations count as active.) Tj ET
+0.08 0.16 0.29 rg BT /F2 9 Tf 44 226 Td (What happens on full payment?) Tj ET
+0.3 0.34 0.4 rg BT /F1 8.5 Tf 44 214 Td (When payment covers the remaining total, the reservation is marked completed. Partial payment leaves a) Tj ET
+0.3 0.34 0.4 rg BT /F1 8.5 Tf 44 203 Td (balance.) Tj ET
+0.83 0.87 0.9 rg 44 34 524 0.6 re f
+0.3 0.34 0.4 rg BT /F1 7 Tf 44 20 Td (MANG TV LAUNDRY  ?  DEFENSE HANDOUT) Tj ET
+0.3 0.34 0.4 rg BT /F1 7 Tf 548 20 Td (2) Tj ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 7 0 R >>
+endobj
+9 0 obj
+<< /Length 2996 >>
+stream
+0.08 0.16 0.29 rg 0 780 612 12 re f
+0.08 0.16 0.29 rg BT /F2 18 Tf 44 746 Td (LIKELY PANEL QUESTIONS) Tj ET
+0.08 0.16 0.29 rg BT /F2 9 Tf 44 715 Td (How are roles separated?) Tj ET
+0.3 0.34 0.4 rg BT /F1 8.5 Tf 44 703 Td (Authenticated routes apply role middleware: customer routes are for customers; staff routes allow) Tj ET
+0.3 0.34 0.4 rg BT /F1 8.5 Tf 44 692 Td (staff and owners; owner administration routes are owner-only.) Tj ET
+0.08 0.16 0.29 rg BT /F2 9 Tf 44 676 Td (Can customers cancel reservations?) Tj ET
+0.3 0.34 0.4 rg BT /F1 8.5 Tf 44 664 Td (They can request cancellation for an eligible future reservation. It becomes pending cancellation for) Tj ET
+0.3 0.34 0.4 rg BT /F1 8.5 Tf 44 653 Td (shop handling.) Tj ET
+0.08 0.16 0.29 rg BT /F2 9 Tf 44 637 Td (What if email is unavailable?) Tj ET
+0.3 0.34 0.4 rg BT /F1 8.5 Tf 44 625 Td (Core reservation and payment records remain in the application. Email delivery depends on mail) Tj ET
+0.3 0.34 0.4 rg BT /F1 8.5 Tf 44 614 Td (configuration; failures are logged.) Tj ET
+0.08 0.16 0.29 rg BT /F2 9 Tf 44 598 Td (What are the system limits?) Tj ET
+0.3 0.34 0.4 rg BT /F1 8.5 Tf 44 586 Td (It is a web application requiring a configured database and server. Email features require a) Tj ET
+0.3 0.34 0.4 rg BT /F1 8.5 Tf 44 575 Td (configured mail driver. The demo depends on prepared accounts and data.) Tj ET
+0.08 0.16 0.29 rg BT /F2 9 Tf 44 559 Td (How would you improve it?) Tj ET
+0.3 0.34 0.4 rg BT /F1 8.5 Tf 44 547 Td (Potential next steps include richer operational analytics, automated deployment and backups, expanded) Tj ET
+0.3 0.34 0.4 rg BT /F1 8.5 Tf 44 536 Td (audit/report exports, and usability feedback from actual shop users.) Tj ET
+0.08 0.16 0.29 rg BT /F2 12 Tf 44 518 Td (Technical facts to remember) Tj ET
+0.3 0.34 0.4 rg BT /F1 9 Tf 48 500 Td (? Framework: Laravel 12; server-side application written in PHP.) Tj ET
+0.3 0.34 0.4 rg BT /F1 9 Tf 48 483 Td (? Database: MySQL \(per project setup instructions\).) Tj ET
+0.3 0.34 0.4 rg BT /F1 9 Tf 48 466 Td (? Roles: customer, staff, owner.) Tj ET
+0.3 0.34 0.4 rg BT /F1 9 Tf 48 449 Td (? Key records include users/customers, services, reservation slots, reservations, payments, expenses,) Tj ET
+0.3 0.34 0.4 rg BT /F1 9 Tf 48 437 Td (and activity logs.) Tj ET
+0.3 0.34 0.4 rg BT /F1 9 Tf 48 420 Td (? Payment methods accepted: cash, GCash, bank transfer, and other.) Tj ET
+0.08 0.16 0.29 rg BT /F2 12 Tf 44 401 Td (Presenter reminder) Tj ET
+0.3 0.34 0.4 rg BT /F1 9 Tf 48 383 Td (Use only features you can show in the running build. Keep answers direct: describe implemented) Tj ET
+0.3 0.34 0.4 rg BT /F1 9 Tf 48 371 Td (behavior, then acknowledge configuration-dependent items such as email. Do not promise features) Tj ET
+0.3 0.34 0.4 rg BT /F1 9 Tf 48 359 Td (outside the current demo.) Tj ET
+0.83 0.87 0.9 rg 44 34 524 0.6 re f
+0.3 0.34 0.4 rg BT /F1 7 Tf 44 20 Td (MANG TV LAUNDRY  ?  DEFENSE HANDOUT) Tj ET
+0.3 0.34 0.4 rg BT /F1 7 Tf 548 20 Td (3) Tj ET
+endstream
+endobj
+10 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 9 0 R >>
+endobj
+xref
+0 11
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000134 00000 n 
+0000000204 00000 n 
+0000000279 00000 n 
+0000004082 00000 n 
+0000004218 00000 n 
+0000008625 00000 n 
+0000008761 00000 n 
+0000011809 00000 n 
+trailer
+<< /Size 11 /Root 1 0 R >>
+startxref
+11946
+%%EOF
